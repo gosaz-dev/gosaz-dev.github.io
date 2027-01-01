@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gosaz-dev.github.io/gosaz/sitemap.xml
